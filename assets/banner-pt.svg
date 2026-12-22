@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Joyvis Santana</title>
+  <desc id="d">Senior Software Engineer, Forward Deployed Engineer, Arquiteto de Soluções. Transformo processos de negócio em sistemas em produção com resultados medidos.</desc>
+  <rect width="1200" height="300" fill="#1F4E5A"/>
+  <rect x="0" y="0" width="14" height="300" fill="#A4472A"/>
+  <rect x="64" y="226" width="72" height="5" fill="#F2B84B"/>
+  <text x="64" y="128" fill="#F5F1EA" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="64" font-weight="700">Joyvis Santana</text>
+  <text x="64" y="176" fill="#F5F1EA" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">Senior Software Engineer · Forward Deployed Engineer · Arquiteto de Soluções</text>
+  <text x="64" y="212" fill="#F5F1EA" fill-opacity="0.8" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Transformo processos de negócio em sistemas em produção com resultados medidos, usando IA.</text>
+</svg>
